@@ -1,0 +1,17 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/jayco-vintage-windup-camper> a poiesis:MadeWorldArtefact ;
+    dct:title "1980s Australian Vintage Pop-Top Wind-Up Camper Trailer" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/jayco-vintage-windup-camper#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/jayco-vintage-windup-camper#socket-stocking-aref> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/jayco-vintage-windup-camper#socket_entry_or_mount> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/jayco-vintage-windup-camper#socket_provenance_plaque> ;
+    poiesis:curbMassKg "890.0"^^xsd:decimal ;
+    poiesis:groundContact "plinth_or_tyre_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .
+<https://qualia.poiesis.org/entities/jayco-vintage-windup-camper> poiesis:hasEquipmentSocket <https://qualia.poiesis.org/entities/jayco-vintage-windup-camper#socket_roof_starlink> .
